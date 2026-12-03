@@ -12,7 +12,7 @@ import { join } from "node:path";
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 const line =
-  "The kettle filed a complaint about my morning routine, so I stayed to mediate. It won, and now I am late.";
+  "The kettle filed complaint 47 about my 6 a.m. tea, so I stayed to mediate. It won, and now I am late.";
 
 mkdirSync(outputDir, { recursive: true });
 // Empty the output directory's contents only — never remove the dir itself.
